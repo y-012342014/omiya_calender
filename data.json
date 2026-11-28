@@ -9215,9 +9215,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2126511410922521039",
-   "thumb": "https://pbs.twimg.com/media/HW_xeLEaMAAtUvK?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HW_xeLEaMAAtUvK?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2126669740999634990",
+   "thumb": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2026-11-28",
@@ -9321,15 +9321,16 @@
    "start": "11:45",
    "stage": "14:50-15:10",
    "tickets": [
-    "https://ticketdive.com/event/JAPANIDOLSUPERLIVE2026ShinjukuReNY"
+    "https://ticketdive.com/event/JAPANIDOLSUPERLIVE2026ShinjukuReNY",
+    "https://t-dv.com/JAPANIDOLSUPERLIVE2026ShinjukuReNY"
    ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2125934869268374003",
-   "thumb": "https://pbs.twimg.com/media/HYDUB2GaYAEDD7s?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYDUB2GaYAEDD7s?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2126669740999634990",
+   "thumb": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-03",
@@ -9511,13 +9512,13 @@
    "tickets": [
     "https://tiget.net/events/542547"
    ],
-   "type": "live",
+   "type": "event",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2126307703878463839",
-   "thumb": "https://pbs.twimg.com/media/HYIpeEHa8AACBCs?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYIpeEHa8AACBCs?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2126669946054713440",
+   "thumb": "https://pbs.twimg.com/media/HYHNLL5bAAAPQOv?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYHNLL5bAAAPQOv?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-13",
@@ -9639,6 +9640,58 @@
    "image": "https://pbs.twimg.com/media/HXEemuqaUAAHaft?format=jpg&name=medium"
   },
   {
+   "key": "idoll_omiya|2026-12-24",
+   "account": "idoll_omiya",
+   "date": "2026-12-24",
+   "title": "KAIZOKU FES X’mas Special",
+   "venue": "新宿APEXIA",
+   "open": "16:00",
+   "start": "16:30",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/541878"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2126662405077733378",
+   "thumb": "https://pbs.twimg.com/media/HYNLj_5a8AAPrDe?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYNLj_5a8AAPrDe?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2026-12-24",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2026-12-24",
+   "account": "hymel_info",
+   "date": "2026-12-24",
+   "title": "KAIZOKU FES X’mas Special",
+   "venue": "新宿APEXIA",
+   "open": "16:00",
+   "start": "16:30",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/541878"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2126662404125974730",
+   "thumb": "https://pbs.twimg.com/media/HYNLtkzakAAVMJR?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYNLtkzakAAVMJR?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2026-12-24",
+     "how": "same"
+    }
+   ]
+  },
+  {
    "key": "idoll_omiya|2026-12-27",
    "account": "idoll_omiya",
    "date": "2026-12-27",
@@ -9694,7 +9747,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "パチパチパーティー",
+   "title": "1周年記念ライブパチパチパーティー",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -9706,9 +9759,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2126579343967334820",
-   "thumb": "https://pbs.twimg.com/media/HYJVqR1aAAA2Jve?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYJVqR1aAAA2Jve?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2126609420373422291",
+   "thumb": "https://pbs.twimg.com/media/HYM6NtMaQAAWOS-?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYM6NtMaQAAWOS-?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2027-01-23",
@@ -9805,10 +9858,10 @@
    "status": "scheduled",
    "sale": "soldout",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2126303759529816312",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/idoll_omiya/status/2126669740999634990",
+   "thumb": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=medium"
   }
  ],
- "updated": "2026-11-28T18:03:50+09:00"
+ "updated": "2026-11-29T08:06:35+09:00"
 }
