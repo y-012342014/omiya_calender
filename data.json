@@ -9747,7 +9747,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "1周年記念ライブパチパチパーティー",
+   "title": "パチパチパーティー",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -9759,9 +9759,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2126609420373422291",
-   "thumb": "https://pbs.twimg.com/media/HYM6NtMaQAAWOS-?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYM6NtMaQAAWOS-?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2127032332796428469",
+   "thumb": "https://pbs.twimg.com/media/HYJS2gDa0AAxM_k?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYJS2gDa0AAxM_k?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2027-01-23",
@@ -9863,5 +9863,5 @@
    "image": "https://pbs.twimg.com/media/HYNysbYakAEHnou?format=jpg&name=medium"
   }
  ],
- "updated": "2026-11-29T12:02:10+09:00"
+ "updated": "2026-11-30T08:00:30+09:00"
 }
