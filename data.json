@@ -9425,6 +9425,26 @@
    "image": "https://pbs.twimg.com/media/HYDVBzya0AAR8l_?format=jpg&name=medium"
   },
   {
+   "key": "idoll_omiya|2026-12-05",
+   "account": "idoll_omiya",
+   "date": "2026-12-05",
+   "title": "IDOL CONTENT EXPO @秋葉原ゼスト~冬到来!ワンコイン還元祭~",
+   "venue": "秋葉原ZEST",
+   "open": "13:00",
+   "start": "13:30",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/543767"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2127746644313887222",
+   "thumb": "https://pbs.twimg.com/media/HYdGICpaUAAXqe_?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYdGICpaUAAXqe_?format=jpg&name=medium"
+  },
+  {
    "key": "idoll_omiya|2026-12-06",
    "account": "idoll_omiya",
    "date": "2026-12-06",
@@ -9779,9 +9799,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2127360909572235682",
-   "thumb": "https://pbs.twimg.com/media/HYXndn0bsAEKFHu?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYXndn0bsAEKFHu?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2127704263438528535",
+   "thumb": "https://pbs.twimg.com/media/HYbRGsqakAAEhae?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYbRGsqakAAEhae?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2027-01-23",
@@ -9888,5 +9908,5 @@
    "image": "https://pbs.twimg.com/media/HYWthRqa0AAAJVn?format=jpg&name=medium"
   }
  ],
- "updated": "2026-11-30T22:00:32+09:00"
+ "updated": "2026-12-01T22:00:15+09:00"
 }
