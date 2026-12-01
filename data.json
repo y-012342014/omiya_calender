@@ -9828,12 +9828,13 @@
    "key": "hymel_info|2027-01-24",
    "account": "hymel_info",
    "date": "2027-01-24",
-   "title": "HyperMelty 初の単独遠征（大阪）",
+   "title": "いつだって青い春。東名阪ツアー『全力疾走！』大阪 1部",
    "venue": "心斎橋CLAPPER",
    "open": "11:30",
    "start": "12:00",
    "stage": null,
    "tickets": [
+    "https://t-dv.com/0124_osaka",
     "https://ticketdive.com/event/0124_osaka"
    ],
    "type": "live",
@@ -9908,5 +9909,5 @@
    "image": "https://pbs.twimg.com/media/HYWthRqa0AAAJVn?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-01T22:00:15+09:00"
+ "updated": "2026-12-01T22:46:58+09:00"
 }
