@@ -9885,7 +9885,7 @@
    "key": "idoll_omiya|2027-03-09",
    "account": "idoll_omiya",
    "date": "2027-03-09",
-   "title": "12th ONE MAN LIVE",
+   "title": "Zeppワンマン",
    "venue": "Zepp Shinjuku",
    "open": null,
    "start": null,
@@ -9902,12 +9902,12 @@
    ],
    "type": "live",
    "status": "scheduled",
-   "sale": "soldout",
+   "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2127297226053664795",
-   "thumb": "https://pbs.twimg.com/media/HYWthRqa0AAAJVn?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYWthRqa0AAAJVn?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2128023248340439240",
+   "thumb": "https://pbs.twimg.com/media/HYhBysIbAAAVjRU?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYhBysIbAAAVjRU?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-02T08:00:21+09:00"
+ "updated": "2026-12-02T18:00:11+09:00"
 }
