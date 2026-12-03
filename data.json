@@ -9465,6 +9465,24 @@
    "image": "https://pbs.twimg.com/media/HYhYFYwboAAerA7?format=jpg&name=medium"
   },
   {
+   "key": "hymel_info|2026-12-09",
+   "account": "hymel_info",
+   "date": "2026-12-09",
+   "title": "#塩見きら to #サーキット山形 のアイドル確率論",
+   "venue": null,
+   "open": null,
+   "start": null,
+   "stage": null,
+   "tickets": [],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2128448444016861191",
+   "thumb": "https://pbs.twimg.com/media/HYnEXOQbMAAlpy7?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnEXOQbMAAlpy7?format=jpg&name=medium"
+  },
+  {
    "key": "hymel_info|2026-12-13",
    "account": "hymel_info",
    "date": "2026-12-13",
@@ -9647,7 +9665,7 @@
    "venue": "SHIBUYA THE GAME",
    "open": "10:00",
    "start": "10:30",
-   "stage": null,
+   "stage": "10:55-11:15",
    "tickets": [
     "https://livepocket.jp/e/87_zr"
    ],
@@ -9655,9 +9673,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2121800357881717039",
-   "thumb": "https://pbs.twimg.com/media/HXEemuqaUAAHaft?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HXEemuqaUAAHaft?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2128459239576490146",
+   "thumb": "https://pbs.twimg.com/media/HYnDUoNaoAAMuGu?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnDUoNaoAAMuGu?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-24",
@@ -9904,10 +9922,10 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2128405403868532910",
-   "thumb": "https://pbs.twimg.com/media/HYmc1gDbwAAuywd?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYmc1gDbwAAuywd?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2128426834765520940",
+   "thumb": null,
+   "image": null
   }
  ],
- "updated": "2026-12-03T18:00:22+09:00"
+ "updated": "2026-12-03T22:00:17+09:00"
 }
