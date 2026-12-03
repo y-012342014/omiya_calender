@@ -9428,11 +9428,11 @@
    "key": "idoll_omiya|2026-12-05",
    "account": "idoll_omiya",
    "date": "2026-12-05",
-   "title": "IDOL CONTENT EXPO@秋葉原ゼスト",
+   "title": "IDOL CONTENT EXPO",
    "venue": "秋葉原ZEST",
    "open": "13:00",
    "start": "13:30",
-   "stage": null,
+   "stage": "14:45-15:10",
    "tickets": [
     "https://tiget.net/events/543767"
    ],
@@ -9440,9 +9440,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2128405403868532910",
-   "thumb": "https://pbs.twimg.com/media/HYmc1gDbwAAuywd?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYmc1gDbwAAuywd?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2128497632855437741",
+   "thumb": "https://pbs.twimg.com/media/HYnxPvBbkAAk1f6?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnxPvBbkAAk1f6?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-06",
@@ -9927,5 +9927,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-03T22:00:17+09:00"
+ "updated": "2026-12-04T08:00:20+09:00"
 }
