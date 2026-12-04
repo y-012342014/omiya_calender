@@ -9802,6 +9802,58 @@
    "image": "https://pbs.twimg.com/media/HYWNOl8aUAA8rTt?format=jpg&name=medium"
   },
   {
+   "key": "idoll_omiya|2027-01-01",
+   "account": "idoll_omiya",
+   "date": "2027-01-01",
+   "title": "LEMONADE SODA Happy New Year",
+   "venue": "浅草花劇場",
+   "open": "11:00",
+   "start": "11:20",
+   "stage": "13:30-14:30",
+   "tickets": [
+    "https://tiget.net/events/543750"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2128791423654752581",
+   "thumb": "https://pbs.twimg.com/media/HYnNikAaoAAg-7T?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnNikAaoAAg-7T?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2027-01-01",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2027-01-01",
+   "account": "hymel_info",
+   "date": "2027-01-01",
+   "title": "LEMONADE SODA Happy New Year",
+   "venue": "浅草花劇場",
+   "open": "11:00",
+   "start": "11:20",
+   "stage": "11:45-12:10",
+   "tickets": [
+    "https://tiget.net/events/543750"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2128791434656469500",
+   "thumb": "https://pbs.twimg.com/media/HYnk-OMbIAA9o5B?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnk-OMbIAA9o5B?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2027-01-01",
+     "how": "same"
+    }
+   ]
+  },
+  {
    "key": "idoll_omiya|2027-01-08",
    "account": "idoll_omiya",
    "date": "2027-01-08",
@@ -9927,5 +9979,5 @@
    "image": "https://pbs.twimg.com/media/HYqxZeHaQAAceLM?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-04T18:00:30+09:00"
+ "updated": "2026-12-04T22:00:23+09:00"
 }
