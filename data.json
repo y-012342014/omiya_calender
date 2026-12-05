@@ -9440,9 +9440,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129048120227217697",
-   "thumb": "https://pbs.twimg.com/media/HYnxvQAa8AAc4vk?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYnxvQAa8AAc4vk?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2129112204943437919",
+   "thumb": "https://pbs.twimg.com/media/HYwgPEEbMAAX2eh?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYwgPEEbMAAX2eh?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-06",
@@ -9681,6 +9681,26 @@
    "key": "idoll_omiya|2026-12-24",
    "account": "idoll_omiya",
    "date": "2026-12-24",
+   "title": "Girl's Bomb!!~Xmas DAY1~",
+   "venue": "秋葉原サーキット",
+   "open": null,
+   "start": null,
+   "stage": null,
+   "tickets": [
+    "https://t-dv.com/XmasGB_Day1"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2129063212180201982",
+   "thumb": "https://pbs.twimg.com/media/HYsJ8xPawAAKE6Z?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYsJ8xPawAAKE6Z?format=jpg&name=medium"
+  },
+  {
+   "key": "idoll_omiya|2026-12-24|2",
+   "account": "idoll_omiya",
+   "date": "2026-12-24",
    "title": "KAIZOKU FES X’mas Special",
    "venue": "新宿APEXIA",
    "open": "16:00",
@@ -9724,7 +9744,7 @@
    "image": "https://pbs.twimg.com/media/HYNLtkzakAAVMJR?format=jpg&name=medium",
    "also": [
     {
-     "key": "idoll_omiya|2026-12-24",
+     "key": "idoll_omiya|2026-12-24|2",
      "how": "same"
     }
    ]
@@ -9874,6 +9894,26 @@
    "image": "https://pbs.twimg.com/media/HYbRGsqakAAEhae?format=jpg&name=medium"
   },
   {
+   "key": "idoll_omiya|2027-01-11",
+   "account": "idoll_omiya",
+   "date": "2027-01-11",
+   "title": "強定",
+   "venue": "下北沢シャングリラ",
+   "open": "11:00",
+   "start": "11:30",
+   "stage": "11:30-11:55",
+   "tickets": [
+    "https://ticketdive.com/event/roadtozeppshinjuku111"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2129123616570884509",
+   "thumb": "https://pbs.twimg.com/media/HYnPjjJbYAE_EAF?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnPjjJbYAE_EAF?format=jpg&name=medium"
+  },
+  {
    "key": "hymel_info|2027-01-23",
    "account": "hymel_info",
    "date": "2027-01-23",
@@ -9955,7 +9995,7 @@
    "key": "idoll_omiya|2027-03-09",
    "account": "idoll_omiya",
    "date": "2027-03-09",
-   "title": "来場証明書",
+   "title": "12th ONE MAN LIVE",
    "venue": "Zepp Shinjuku",
    "open": null,
    "start": null,
@@ -9974,10 +10014,10 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2128776333471735998",
-   "thumb": "https://pbs.twimg.com/media/HYqxZeHaQAAceLM?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYqxZeHaQAAceLM?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2129112204943437919",
+   "thumb": "https://pbs.twimg.com/media/HYwgPEEbMAAX2eh?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYwgPEEbMAAX2eh?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-05T12:00:33+09:00"
+ "updated": "2026-12-05T18:00:35+09:00"
 }
