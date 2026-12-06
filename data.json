@@ -9966,6 +9966,58 @@
    "image": "https://pbs.twimg.com/media/HYnQ8wzaUAIKB_K?format=jpg&name=medium"
   },
   {
+   "key": "idoll_omiya|2027-01-17",
+   "account": "idoll_omiya",
+   "date": "2027-01-17",
+   "title": "絵日記",
+   "venue": "代々木ミューズホール",
+   "open": "11:00",
+   "start": "11:30",
+   "stage": null,
+   "tickets": [
+    "https://ticketdive.com/event/asahinamimi2026"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2129569162603466841",
+   "thumb": "https://pbs.twimg.com/media/HY2_3PHboAEjy3y?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY2_3PHboAEjy3y?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2027-01-17",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2027-01-17",
+   "account": "hymel_info",
+   "date": "2027-01-17",
+   "title": "୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧",
+   "venue": "代々木ミューズホール",
+   "open": "11:00",
+   "start": "11:30",
+   "stage": null,
+   "tickets": [
+    "https://ticketdive.com/event/asahinamimi2026"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2129569123302875421",
+   "thumb": "https://pbs.twimg.com/media/HY2_09sbYAAXC6i?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY2_09sbYAAXC6i?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2027-01-17",
+     "how": "same"
+    }
+   ]
+  },
+  {
    "key": "hymel_info|2027-01-23",
    "account": "hymel_info",
    "date": "2027-01-23",
@@ -10071,5 +10123,5 @@
    "image": "https://pbs.twimg.com/media/HYwgPEEbMAAX2eh?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-06T22:00:23+09:00"
+ "updated": "2026-12-07T06:12:45+09:00"
 }
