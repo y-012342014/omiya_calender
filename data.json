@@ -9550,9 +9550,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2129874613350105116",
-   "thumb": "https://pbs.twimg.com/media/HY7LgkeaQAAiD-T?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY7LgkeaQAAiD-T?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2129938998202147031",
+   "thumb": "https://pbs.twimg.com/media/HY7Pt7pb0AAWHXQ?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY7Pt7pb0AAWHXQ?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2026-12-13",
@@ -10071,9 +10071,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129569162603466841",
-   "thumb": "https://pbs.twimg.com/media/HY2_3PHboAEjy3y?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY2_3PHboAEjy3y?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2129931438078275854",
+   "thumb": "https://pbs.twimg.com/media/HYv4UjIbIAAoJD2?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYv4UjIbIAAoJD2?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2027-01-17",
@@ -10097,9 +10097,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2129569123302875421",
-   "thumb": "https://pbs.twimg.com/media/HY2_09sbYAAXC6i?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY2_09sbYAAXC6i?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2129931433544417719",
+   "thumb": "https://pbs.twimg.com/media/HYnZVNUboAAXheC?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnZVNUboAAXheC?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-17",
@@ -10213,5 +10213,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-07T22:00:29+09:00"
+ "updated": "2026-12-08T08:00:29+09:00"
 }
