@@ -9550,7 +9550,7 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2129863503620284684",
+   "post": "https://x.com/hymel_info/status/2129874613350105116",
    "thumb": "https://pbs.twimg.com/media/HY7LgkeaQAAiD-T?format=jpg&name=small",
    "image": "https://pbs.twimg.com/media/HY7LgkeaQAAiD-T?format=jpg&name=medium"
   },
@@ -9817,9 +9817,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129164241081147846",
-   "thumb": "https://pbs.twimg.com/media/HYxOyVFbYAAiXfI?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYxOyVFbYAAiXfI?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2129893685450203574",
+   "thumb": "https://pbs.twimg.com/media/HY3EQAfacAEpOPY?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY3EQAfacAEpOPY?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-24|2",
@@ -10021,6 +10021,24 @@
    "key": "idoll_omiya|2027-01-11",
    "account": "idoll_omiya",
    "date": "2027-01-11",
+   "title": "MIRAI系アイドルSPライブ 2ndSeason#36",
+   "venue": "白金高輪SELENE b2",
+   "open": "11:00",
+   "start": "11:15",
+   "stage": null,
+   "tickets": [],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2129908793995882585",
+   "thumb": "https://pbs.twimg.com/media/HY6qrOvbEAEWxNh?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY6qrOvbEAEWxNh?format=jpg&name=medium"
+  },
+  {
+   "key": "idoll_omiya|2027-01-11|2",
+   "account": "idoll_omiya",
+   "date": "2027-01-11",
    "title": "強定",
    "venue": "下北沢シャングリラ",
    "open": "11:00",
@@ -10195,5 +10213,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-07T18:00:39+09:00"
+ "updated": "2026-12-07T22:00:29+09:00"
 }
