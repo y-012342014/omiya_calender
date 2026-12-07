@@ -9535,6 +9535,26 @@
    ]
   },
   {
+   "key": "hymel_info|2026-12-11",
+   "account": "hymel_info",
+   "date": "2026-12-11",
+   "title": "IDOL CONTENT EXPO@日暮里ネコシアター~大好評!みんな大好き無銭LIVE~",
+   "venue": "日暮里ネコシアター",
+   "open": "16:30",
+   "start": "17:00",
+   "stage": "17:00-17:20",
+   "tickets": [
+    "https://tiget.net/events/545423"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2129863503620284684",
+   "thumb": "https://pbs.twimg.com/media/HY7LgkeaQAAiD-T?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY7LgkeaQAAiD-T?format=jpg&name=medium"
+  },
+  {
    "key": "hymel_info|2026-12-13",
    "account": "hymel_info",
    "date": "2026-12-13",
@@ -9636,6 +9656,58 @@
    "post": "https://x.com/hymel_info/status/2125575239383855315",
    "thumb": "https://pbs.twimg.com/media/HX5alXpaYAAa_KH?format=jpg&name=small",
    "image": "https://pbs.twimg.com/media/HX5alXpaYAAa_KH?format=jpg&name=medium"
+  },
+  {
+   "key": "idoll_omiya|2026-12-17",
+   "account": "idoll_omiya",
+   "date": "2026-12-17",
+   "title": "Theory",
+   "venue": "アイドル育成型ライブカフェIDOLL",
+   "open": "19:00",
+   "start": "19:20",
+   "stage": "19:20-19:35 / 20:05-20:25",
+   "tickets": [
+    "https://tiget.net/events/545067"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": "on",
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2129776105079144593",
+   "thumb": "https://pbs.twimg.com/media/HY58AaDbIAAo3sc?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY58AaDbIAAo3sc?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2026-12-17",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2026-12-17",
+   "account": "hymel_info",
+   "date": "2026-12-17",
+   "title": "Theory",
+   "venue": "アイドル育成型ライブカフェIDOLL",
+   "open": "19:00",
+   "start": "19:20",
+   "stage": "19:45-20:05",
+   "tickets": [
+    "https://tiget.net/events/545067"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": "on",
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2129776826973302925",
+   "thumb": "https://pbs.twimg.com/media/HY58rMIbMAAkgaL?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY58rMIbMAAkgaL?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2026-12-17",
+     "how": "same"
+    }
+   ]
   },
   {
    "key": "idoll_omiya|2026-12-19",
@@ -10123,5 +10195,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-07T12:00:14+09:00"
+ "updated": "2026-12-07T18:00:39+09:00"
 }
