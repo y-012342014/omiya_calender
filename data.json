@@ -9673,9 +9673,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129776105079144593",
-   "thumb": "https://pbs.twimg.com/media/HY58AaDbIAAo3sc?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY58AaDbIAAo3sc?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2130286277769699351",
+   "thumb": "https://pbs.twimg.com/media/HZA1tqAbgAAguQd?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZA1tqAbgAAguQd?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-17",
@@ -9687,7 +9687,7 @@
    "key": "hymel_info|2026-12-17",
    "account": "hymel_info",
    "date": "2026-12-17",
-   "title": "Theory",
+   "title": "「Theory」配信リリース記念Live",
    "venue": "アイドル育成型ライブカフェIDOLL",
    "open": "19:00",
    "start": "19:20",
@@ -9699,9 +9699,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2129776826973302925",
-   "thumb": "https://pbs.twimg.com/media/HY58rMIbMAAkgaL?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY58rMIbMAAkgaL?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2130286282379080038",
+   "thumb": "https://pbs.twimg.com/media/HY6uSuibwAALHiM?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY6uSuibwAALHiM?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-17",
@@ -10213,5 +10213,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-08T22:00:15+09:00"
+ "updated": "2026-12-09T08:00:13+09:00"
 }
