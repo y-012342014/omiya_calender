@@ -9926,6 +9926,24 @@
    ]
   },
   {
+   "key": "idoll_omiya|2026-12-28",
+   "account": "idoll_omiya",
+   "date": "2026-12-28",
+   "title": "ABC IDOL",
+   "venue": "YOKOHAMA COAST garage+",
+   "open": "10:30",
+   "start": "11:00",
+   "stage": null,
+   "tickets": [],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2130618460447379938",
+   "thumb": "https://pbs.twimg.com/media/HZFVbDSaYAAdfX3?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZFVbDSaYAAdfX3?format=jpg&name=medium"
+  },
+  {
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
@@ -10213,5 +10231,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-09T12:00:37+09:00"
+ "updated": "2026-12-09T22:00:32+09:00"
 }
