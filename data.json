@@ -9487,7 +9487,7 @@
    "account": "idoll_omiya",
    "date": "2026-12-10",
    "title": "IDOL CONTENT EXPO",
-   "venue": "TwinBoxGARAGE",
+   "venue": "TwinBox GARAGE",
    "open": "18:20",
    "start": "18:50",
    "stage": "20:30-20:55",
@@ -9498,9 +9498,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2130860056316920141",
-   "thumb": "https://pbs.twimg.com/media/HYxmGT4bkAA41bS?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYxmGT4bkAA41bS?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2131003741432352792",
+   "thumb": "https://pbs.twimg.com/media/HZLYchsbMAAYzew?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZLYchsbMAAYzew?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-10",
@@ -9622,13 +9622,13 @@
    "tickets": [
     "https://tiget.net/events/542547"
    ],
-   "type": "event",
+   "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2126669946054713440",
-   "thumb": "https://pbs.twimg.com/media/HYHNLL5bAAAPQOv?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYHNLL5bAAAPQOv?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2131003741432352792",
+   "thumb": "https://pbs.twimg.com/media/HZLYchsbMAAYzew?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZLYchsbMAAYzew?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-13",
@@ -9939,9 +9939,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2130618460447379938",
-   "thumb": "https://pbs.twimg.com/media/HZFVbDSaYAAdfX3?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZFVbDSaYAAdfX3?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2130980858840633840",
+   "thumb": "https://pbs.twimg.com/media/HZFVq8AboAAp9b2?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZFVq8AboAAp9b2?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2026-12-28",
@@ -10228,10 +10228,10 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2129772635768635830",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/idoll_omiya/status/2131003741432352792",
+   "thumb": "https://pbs.twimg.com/media/HZLYchsbMAAYzew?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZLYchsbMAAYzew?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-10T18:00:34+09:00"
+ "updated": "2026-12-10T22:00:31+09:00"
 }
