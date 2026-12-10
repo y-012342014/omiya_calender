@@ -9498,9 +9498,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129214207359156665",
-   "thumb": "https://pbs.twimg.com/media/HYxl6wzboAAkrOI?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYxl6wzboAAkrOI?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2130860056316920141",
+   "thumb": "https://pbs.twimg.com/media/HYxmGT4bkAA41bS?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYxmGT4bkAA41bS?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-10",
@@ -9524,9 +9524,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2129214207325257911",
-   "thumb": "https://pbs.twimg.com/media/HYxsn9HbMAAU5je?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYxsn9HbMAAU5je?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2130860070938325461",
+   "thumb": "https://pbs.twimg.com/media/HYxsr5oaUAAWqaw?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYxsr5oaUAAWqaw?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-10",
@@ -10172,18 +10172,20 @@
    "account": "idoll_omiya",
    "date": "2027-02-06",
    "title": "名古屋遠征（1日目）",
-   "venue": null,
-   "open": null,
-   "start": null,
+   "venue": "栄・新栄エリア15会場以上",
+   "open": "11:30",
+   "start": "12:00",
    "stage": null,
-   "tickets": [],
+   "tickets": [
+    "https://w.pia.jp/t/derarockfes2027/"
+   ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2123634945377575324",
-   "thumb": "https://pbs.twimg.com/media/HXigkPjaEAEfunW?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HXigkPjaEAEfunW?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2130950689467863347",
+   "thumb": "https://pbs.twimg.com/media/HZJha_UaoAA4PPe?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZJha_UaoAA4PPe?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-02-07",
@@ -10231,5 +10233,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-09T22:00:32+09:00"
+ "updated": "2026-12-10T18:00:34+09:00"
 }
