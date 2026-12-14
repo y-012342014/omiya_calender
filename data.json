@@ -9653,9 +9653,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2125575239383855315",
-   "thumb": "https://pbs.twimg.com/media/HX5alXpaYAAa_KH?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HX5alXpaYAAa_KH?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2132309604440887701",
+   "thumb": "https://pbs.twimg.com/media/HX5a1JNbAAICYXQ?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HX5a1JNbAAICYXQ?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-17",
@@ -10069,6 +10069,58 @@
    "image": "https://pbs.twimg.com/media/HYbRGsqakAAEhae?format=jpg&name=medium"
   },
   {
+   "key": "idoll_omiya|2027-01-09",
+   "account": "idoll_omiya",
+   "date": "2027-01-09",
+   "title": null,
+   "venue": "武蔵一宮 氷川神社/大宮公園",
+   "open": null,
+   "start": "11:30",
+   "stage": null,
+   "tickets": [
+    "https://ticketdive.com/event/dmw270109"
+   ],
+   "type": "event",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2132309616210149877",
+   "thumb": "https://pbs.twimg.com/media/HZVQvLoboAA4KJe?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZVQvLoboAA4KJe?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2027-01-09",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2027-01-09",
+   "account": "hymel_info",
+   "date": "2027-01-09",
+   "title": null,
+   "venue": "武蔵一宮 氷川神社/大宮公園",
+   "open": null,
+   "start": "11:30",
+   "stage": null,
+   "tickets": [
+    "https://ticketdive.com/event/dmw270109"
+   ],
+   "type": "event",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2132309619900887117",
+   "thumb": "https://pbs.twimg.com/media/HZV7EBabIAE_Sxt?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZV7EBabIAE_Sxt?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2027-01-09",
+     "how": "same"
+    }
+   ]
+  },
+  {
    "key": "idoll_omiya|2027-01-11",
    "account": "idoll_omiya",
    "date": "2027-01-11",
@@ -10266,5 +10318,5 @@
    "image": "https://pbs.twimg.com/media/HZaNp12a8AAIKJh?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-13T22:00:41+09:00"
+ "updated": "2026-12-14T12:00:33+09:00"
 }
