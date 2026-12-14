@@ -9653,9 +9653,29 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2132309604440887701",
-   "thumb": "https://pbs.twimg.com/media/HX5a1JNbAAICYXQ?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HX5a1JNbAAICYXQ?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2132445254381170861",
+   "thumb": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=medium"
+  },
+  {
+   "key": "idoll_omiya|2026-12-16",
+   "account": "idoll_omiya",
+   "date": "2026-12-16",
+   "title": "ゆめのせいフェス2026",
+   "venue": "東京メガイルミ(大井競馬場)",
+   "open": "16:30",
+   "start": "17:00",
+   "stage": "18:20-18:40",
+   "tickets": [
+    "https://ticketdive.com/event/LuminousWonderland"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2132460613532361117",
+   "thumb": "https://pbs.twimg.com/media/HZf1BHAbgAAjRTi?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZf1BHAbgAAjRTi?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-17",
@@ -9687,7 +9707,7 @@
    "key": "hymel_info|2026-12-17",
    "account": "hymel_info",
    "date": "2026-12-17",
-   "title": "「Theory」配信リリース記念Live",
+   "title": "大宮I☆DOLL主催",
    "venue": "アイドル育成型ライブカフェIDOLL",
    "open": "19:00",
    "start": "19:20",
@@ -9699,9 +9719,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2130286282379080038",
-   "thumb": "https://pbs.twimg.com/media/HY6uSuibwAALHiM?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY6uSuibwAALHiM?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2132445254381170861",
+   "thumb": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-17",
@@ -9979,7 +9999,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧",
+   "title": "1周年記念ライブ #パチパチパーティー",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -9992,9 +10012,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2131954769254117635",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/hymel_info/status/2132445254381170861",
+   "thumb": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-01-01",
@@ -10207,6 +10227,36 @@
     {
      "key": "idoll_omiya|2027-01-17",
      "how": "same"
+    },
+    {
+     "key": "idoll_omiya|2027-01-17|2",
+     "how": "venue"
+    }
+   ]
+  },
+  {
+   "key": "idoll_omiya|2027-01-17|2",
+   "account": "idoll_omiya",
+   "date": "2027-01-17",
+   "title": "ILJ mini",
+   "venue": "代々木ミューズホール",
+   "open": "15:10",
+   "start": "15:30",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/547070"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2132430414253887653",
+   "thumb": "https://pbs.twimg.com/media/HZeJGdLa0AA8Y96?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZeJGdLa0AA8Y96?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2027-01-17",
+     "how": "venue"
     }
    ]
   },
@@ -10318,5 +10368,5 @@
    "image": "https://pbs.twimg.com/media/HZaNp12a8AAIKJh?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-14T12:00:33+09:00"
+ "updated": "2026-12-14T22:00:37+09:00"
 }
