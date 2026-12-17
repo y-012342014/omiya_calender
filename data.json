@@ -9712,9 +9712,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2133396785104126133",
-   "thumb": "https://pbs.twimg.com/media/HZA2noPbcAAW1eK?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZA2noPbcAAW1eK?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2133528143701086429",
+   "thumb": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-17",
@@ -9738,9 +9738,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133396786190385539",
-   "thumb": "https://pbs.twimg.com/media/HY6uchobgAE8B5Y?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY6uchobgAE8B5Y?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2133528437700866321",
+   "thumb": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-17",
@@ -9776,17 +9776,19 @@
    "venue": "EBISU Viblue",
    "open": "11:00",
    "start": "11:10",
-   "stage": "11:50-12:10",
+   "stage": "11:50-12:10 / 14:50-15:10",
    "tickets": [
-    "https://ticketdive.com/event/t-idol-squall_11"
+    "https://ticketdive.com/event/t-idol-squall_11",
+    "https://t-dv.com/t-idol-squall_11",
+    "https://tiget.net/events/539512"
    ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2127372079322288212",
-   "thumb": "https://pbs.twimg.com/media/HYWvkt5boAAtCzG?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYWvkt5boAAtCzG?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2133528143701086429",
+   "thumb": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-19",
@@ -9804,15 +9806,16 @@
    "start": "11:10",
    "stage": "11:30-11:50",
    "tickets": [
-    "https://ticketdive.com/event/t-idol-squall_11"
+    "https://ticketdive.com/event/t-idol-squall_11",
+    "https://t-dv.com/t-idol-squall_11"
    ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2127372077141246264",
-   "thumb": "https://pbs.twimg.com/media/HYWwQGXbYAAE2RT?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYWwQGXbYAAE2RT?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2133528437700866321",
+   "thumb": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-19|2",
@@ -9960,9 +9963,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133463958426464379",
-   "thumb": "https://pbs.twimg.com/media/HZs5pica4AE1sT9?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZs5pica4AE1sT9?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2133517577603440828",
+   "thumb": "https://pbs.twimg.com/media/HZs63hYbcAAM8C0?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZs63hYbcAAM8C0?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-27",
@@ -10038,7 +10041,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "୨୧┈┈┈┈┈┈┈┈┈┈୨୧",
+   "title": "1周年記念ライブ #パチパチパーティー",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -10051,9 +10054,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133366572635041800",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/hymel_info/status/2133528437700866321",
+   "thumb": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-31",
@@ -10160,10 +10163,62 @@
    ]
   },
   {
+   "key": "idoll_omiya|2027-01-03",
+   "account": "idoll_omiya",
+   "date": "2027-01-03",
+   "title": "IDOL \"NEW YEAR\" FEVER EVER",
+   "venue": "下北沢シャングリラ/MOSAiC/ERA/WAVER",
+   "open": "11:00",
+   "start": "11:30",
+   "stage": null,
+   "tickets": [
+    "https://t-dv.com/idolnewyearfeverever"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2133532685268107687",
+   "thumb": "https://pbs.twimg.com/media/HZusDA7aEAAHt4e?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZusDA7aEAAHt4e?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2027-01-03",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2027-01-03",
+   "account": "hymel_info",
+   "date": "2027-01-03",
+   "title": "IDOL \"NEW YEAR\" FEVER EVER",
+   "venue": "下北沢シャングリラ/MOSAiC/ERA/WAVER",
+   "open": "11:00",
+   "start": "11:30",
+   "stage": null,
+   "tickets": [
+    "https://t-dv.com/idolnewyearfeverever"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2133532664355303587",
+   "thumb": "https://pbs.twimg.com/media/HZur0mwa8AAFthL?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZur0mwa8AAFthL?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2027-01-03",
+     "how": "same"
+    }
+   ]
+  },
+  {
    "key": "idoll_omiya|2027-01-05",
    "account": "idoll_omiya",
    "date": "2027-01-05",
-   "title": "IDOL CONTENT EXPO~新春Premium Circuit LIVE!!!2027~",
+   "title": "IDOL CONTENT EXPO",
    "venue": null,
    "open": "12:00",
    "start": "13:00",
@@ -10175,9 +10230,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2133396766485790929",
-   "thumb": "https://pbs.twimg.com/media/HZrko6Qa0AEuMI_?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZrko6Qa0AEuMI_?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2133547765489709402",
+   "thumb": "https://pbs.twimg.com/media/HZrk5aDaEAAAUwV?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZrk5aDaEAAAUwV?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2027-01-05",
@@ -10201,9 +10256,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133396773427106043",
-   "thumb": "https://pbs.twimg.com/media/HZtA_1EaMAAo38F?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZtA_1EaMAAo38F?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2133547764705566886",
+   "thumb": "https://pbs.twimg.com/media/HZs7mDJaUAA24Om?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZs7mDJaUAA24Om?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-05",
@@ -10487,7 +10542,7 @@
    "key": "idoll_omiya|2027-03-09",
    "account": "idoll_omiya",
    "date": "2027-03-09",
-   "title": "Zeppワンマン",
+   "title": "12th ONE MAN LIVE",
    "venue": "Zepp Shinjuku",
    "open": null,
    "start": null,
@@ -10506,10 +10561,10 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2133457092086489223",
-   "thumb": "https://pbs.twimg.com/media/HZuPX0Na8AAF1od?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZuPX0Na8AAF1od?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2133528143701086429",
+   "thumb": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-17T18:00:47+09:00"
+ "updated": "2026-12-17T22:01:02+09:00"
 }
