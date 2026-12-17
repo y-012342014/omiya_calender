@@ -9945,6 +9945,26 @@
    ]
   },
   {
+   "key": "hymel_info|2026-12-26",
+   "account": "hymel_info",
+   "date": "2026-12-26",
+   "title": "GIRLS MUSIC SQUARE @新宿 1部",
+   "venue": "シアターマーキュリー新宿",
+   "open": "11:30",
+   "start": "11:50",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/548054"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2133463958426464379",
+   "thumb": "https://pbs.twimg.com/media/HZs5pica4AE1sT9?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZs5pica4AE1sT9?format=jpg&name=medium"
+  },
+  {
    "key": "idoll_omiya|2026-12-27",
    "account": "idoll_omiya",
    "date": "2026-12-27",
@@ -10467,7 +10487,7 @@
    "key": "idoll_omiya|2027-03-09",
    "account": "idoll_omiya",
    "date": "2027-03-09",
-   "title": "12th ONE MAN LIVE",
+   "title": "Zeppワンマン",
    "venue": "Zepp Shinjuku",
    "open": null,
    "start": null,
@@ -10486,10 +10506,10 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2133174807772700756",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/idoll_omiya/status/2133457092086489223",
+   "thumb": "https://pbs.twimg.com/media/HZuPX0Na8AAF1od?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZuPX0Na8AAF1od?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-17T12:00:36+09:00"
+ "updated": "2026-12-17T18:00:47+09:00"
 }
