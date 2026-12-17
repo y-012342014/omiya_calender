@@ -9700,7 +9700,7 @@
    "key": "idoll_omiya|2026-12-17",
    "account": "idoll_omiya",
    "date": "2026-12-17",
-   "title": "大宮I☆DOLL主催",
+   "title": "チケット代無料!!",
    "venue": "アイドル育成型ライブカフェIDOLL",
    "open": "19:00",
    "start": "19:20",
@@ -9712,9 +9712,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2133155480143110629",
-   "thumb": "https://pbs.twimg.com/media/HZp9cxebYAAMtc7?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZp9cxebYAAMtc7?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2133396785104126133",
+   "thumb": "https://pbs.twimg.com/media/HZA2noPbcAAW1eK?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZA2noPbcAAW1eK?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-17",
@@ -9726,7 +9726,7 @@
    "key": "hymel_info|2026-12-17",
    "account": "hymel_info",
    "date": "2026-12-17",
-   "title": "大宮I☆DOLL主催",
+   "title": "Theory",
    "venue": "アイドル育成型ライブカフェIDOLL",
    "open": "19:00",
    "start": "19:20",
@@ -9738,9 +9738,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2132445254381170861",
-   "thumb": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZf0oldawAE_rhX?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2133396786190385539",
+   "thumb": "https://pbs.twimg.com/media/HY6uchobgAE8B5Y?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HY6uchobgAE8B5Y?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-17",
@@ -10018,7 +10018,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧",
+   "title": "୨୧┈┈┈┈┈┈┈┈┈┈୨୧",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -10031,7 +10031,7 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2132671999843414254",
+   "post": "https://x.com/hymel_info/status/2133366572635041800",
    "thumb": null,
    "image": null
   },
@@ -10135,6 +10135,58 @@
    "also": [
     {
      "key": "idoll_omiya|2027-01-01",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "idoll_omiya|2027-01-05",
+   "account": "idoll_omiya",
+   "date": "2027-01-05",
+   "title": "IDOL CONTENT EXPO~新春Premium Circuit LIVE!!!2027~",
+   "venue": null,
+   "open": "12:00",
+   "start": "13:00",
+   "stage": null,
+   "tickets": [
+    "https://livepocket.jp/e/newyear2027"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2133396766485790929",
+   "thumb": "https://pbs.twimg.com/media/HZrko6Qa0AEuMI_?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZrko6Qa0AEuMI_?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2027-01-05",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2027-01-05",
+   "account": "hymel_info",
+   "date": "2027-01-05",
+   "title": "IDOL CONTENT EXPO~新春Premium Circuit LIVE!!!2027~",
+   "venue": null,
+   "open": "12:00",
+   "start": "13:00",
+   "stage": null,
+   "tickets": [
+    "https://livepocket.jp/e/newyear2027"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2133396773427106043",
+   "thumb": "https://pbs.twimg.com/media/HZtA_1EaMAAo38F?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZtA_1EaMAAo38F?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2027-01-05",
      "how": "same"
     }
    ]
@@ -10439,5 +10491,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-16T22:00:39+09:00"
+ "updated": "2026-12-17T12:00:36+09:00"
 }
