@@ -9758,6 +9758,34 @@
    "start": "09:20",
    "stage": "14:50-15:10",
    "tickets": [
+    "https://ticketdive.com/event/t-idol-squall_11",
+    "https://t-dv.com/t-idol-squall_11",
+    "https://tiget.net/events/539512"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2134121549431246881",
+   "thumb": "https://pbs.twimg.com/media/HYr3GfIbsAA9QxU?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYr3GfIbsAA9QxU?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2026-12-19",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "idoll_omiya|2026-12-19|2",
+   "account": "idoll_omiya",
+   "date": "2026-12-19",
+   "title": "UP-T FESTIVAL mini Vol.46 Xmas",
+   "venue": "SHIBUYA VIDENT",
+   "open": "09:10",
+   "start": "09:20",
+   "stage": "14:50-15:10",
+   "tickets": [
     "https://tiget.net/events/539512"
    ],
    "type": "live",
@@ -9767,34 +9795,6 @@
    "post": "https://x.com/idoll_omiya/status/2129153816004087951",
    "thumb": "https://pbs.twimg.com/media/HYr2xaqaoAAENZW?format=jpg&name=small",
    "image": "https://pbs.twimg.com/media/HYr2xaqaoAAENZW?format=jpg&name=medium"
-  },
-  {
-   "key": "idoll_omiya|2026-12-19|2",
-   "account": "idoll_omiya",
-   "date": "2026-12-19",
-   "title": "TOKYO IDOL SQUALL Vol.11",
-   "venue": "EBISU Viblue",
-   "open": "11:00",
-   "start": "11:10",
-   "stage": "11:50-12:10 / 14:50-15:10",
-   "tickets": [
-    "https://ticketdive.com/event/t-idol-squall_11",
-    "https://t-dv.com/t-idol-squall_11",
-    "https://tiget.net/events/539512"
-   ],
-   "type": "live",
-   "status": "scheduled",
-   "sale": null,
-   "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2133528143701086429",
-   "thumb": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZvQiNbbwAANim6?format=jpg&name=medium",
-   "also": [
-    {
-     "key": "hymel_info|2026-12-19",
-     "how": "same"
-    }
-   ]
   },
   {
    "key": "hymel_info|2026-12-19",
@@ -9813,12 +9813,12 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133528437700866321",
-   "thumb": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2134076256257990899",
+   "thumb": "https://pbs.twimg.com/media/HYWwm_hagAEUtid?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYWwm_hagAEUtid?format=jpg&name=medium",
    "also": [
     {
-     "key": "idoll_omiya|2026-12-19|2",
+     "key": "idoll_omiya|2026-12-19",
      "how": "same"
     }
    ]
@@ -10061,7 +10061,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "1周年記念ライブ #パチパチパーティー",
+   "title": "୨୧┈┈┈┈┈┈┈┈┈┈┈┈┈┈୨୧",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -10074,9 +10074,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133528437700866321",
-   "thumb": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZvQtZZacAACUQG?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2134121546243604988",
+   "thumb": null,
+   "image": null
   },
   {
    "key": "idoll_omiya|2026-12-31",
@@ -10586,5 +10586,5 @@
    "image": "https://pbs.twimg.com/media/HZ0Guo_bAAAIE2h?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-18T22:00:33+09:00"
+ "updated": "2026-12-19T12:00:30+09:00"
 }
