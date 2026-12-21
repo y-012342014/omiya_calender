@@ -10012,7 +10012,7 @@
    "venue": "シアターマーキュリー新宿",
    "open": "11:30",
    "start": "11:50",
-   "stage": null,
+   "stage": "13:35-13:55",
    "tickets": [
     "https://tiget.net/events/548054"
    ],
@@ -10020,9 +10020,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133517577603440828",
-   "thumb": "https://pbs.twimg.com/media/HZs63hYbcAAM8C0?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZs63hYbcAAM8C0?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2134906715183235391",
+   "thumb": "https://pbs.twimg.com/media/HZ_WPbPbsAAZvbp?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZ_WPbPbsAAZvbp?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-27",
@@ -10112,11 +10112,11 @@
    ],
    "type": "live",
    "status": "scheduled",
-   "sale": null,
+   "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2134643216112820293",
-   "thumb": "https://pbs.twimg.com/media/HZ_GkZuakAI6B9p?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZ_GkZuakAI6B9p?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2134853869427400865",
+   "thumb": null,
+   "image": null
   },
   {
    "key": "idoll_omiya|2026-12-31",
@@ -10646,5 +10646,5 @@
    "image": "https://pbs.twimg.com/media/HZ4YVZZbYAEdPyS?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-21T12:21:16+09:00"
+ "updated": "2026-12-21T18:21:53+09:00"
 }
