@@ -10223,6 +10223,26 @@
    ]
   },
   {
+   "key": "hymel_info|2027-01-01|2",
+   "account": "hymel_info",
+   "date": "2027-01-01",
+   "title": "KAIZOKU FES 新春Special",
+   "venue": "S.U.B TOKYO",
+   "open": "16:10",
+   "start": "16:30",
+   "stage": null,
+   "tickets": [
+    "https://ticketdive.com/event/kaizokufes2027"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2134846322339660277",
+   "thumb": "https://pbs.twimg.com/media/HZ_NEJMacAAg5j3?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZ_NEJMacAAg5j3?format=jpg&name=medium"
+  },
+  {
    "key": "idoll_omiya|2027-01-03",
    "account": "idoll_omiya",
    "date": "2027-01-03",
@@ -10626,5 +10646,5 @@
    "image": "https://pbs.twimg.com/media/HZ4YVZZbYAEdPyS?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-21T08:00:09+09:00"
+ "updated": "2026-12-21T12:21:16+09:00"
 }
