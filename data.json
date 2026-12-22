@@ -10389,24 +10389,6 @@
    ]
   },
   {
-   "key": "idoll_omiya|2027-01-06",
-   "account": "idoll_omiya",
-   "date": "2027-01-06",
-   "title": "週刊SPA!",
-   "venue": null,
-   "open": null,
-   "start": null,
-   "stage": null,
-   "tickets": [],
-   "type": "live",
-   "status": "scheduled",
-   "sale": "before",
-   "sale_start": "2026-12-23",
-   "post": "https://x.com/idoll_omiya/status/2135330455469920692",
-   "thumb": "https://pbs.twimg.com/media/HaI3urFbMAEhfgE?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaI3urFbMAEhfgE?format=jpg&name=medium"
-  },
-  {
    "key": "idoll_omiya|2027-01-08",
    "account": "idoll_omiya",
    "date": "2027-01-08",
@@ -10706,5 +10688,5 @@
    "image": "https://pbs.twimg.com/media/HaCB9vtawAAN1aC?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-22T22:00:07+09:00"
+ "updated": "2026-12-22T22:55:55+09:00"
 }
