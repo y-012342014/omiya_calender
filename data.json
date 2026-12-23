@@ -10124,9 +10124,29 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2135208706883338361",
+   "post": "https://x.com/hymel_info/status/2135571118048133225",
    "thumb": null,
    "image": null
+  },
+  {
+   "key": "hymel_info|2026-12-30",
+   "account": "hymel_info",
+   "date": "2026-12-30",
+   "title": "「FUTURE: SUPER LIVE」大晦日イヴ☆雪空の観覧車編",
+   "venue": "大塚FUTURE",
+   "open": "12:30",
+   "start": "13:00",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/549301"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2135571110376681791",
+   "thumb": "https://pbs.twimg.com/media/HaH5dkgakAApHxm?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaH5dkgakAApHxm?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-31",
@@ -10688,5 +10708,5 @@
    "image": "https://pbs.twimg.com/media/HaCB9vtawAAN1aC?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-23T08:00:21+09:00"
+ "updated": "2026-12-23T12:00:30+09:00"
 }
