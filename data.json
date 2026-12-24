@@ -10030,9 +10030,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2134906715183235391",
-   "thumb": "https://pbs.twimg.com/media/HZ_WPbPbsAAZvbp?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZ_WPbPbsAAZvbp?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2136061643490820484",
+   "thumb": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-27",
@@ -10044,15 +10044,16 @@
    "start": "08:55",
    "stage": "14:45-15:05",
    "tickets": [
-    "https://ticketdive.com/event/kanfes_1227"
+    "https://ticketdive.com/event/kanfes_1227",
+    "https://t-dv.com/kanfes_1227"
    ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2121951359230697763",
-   "thumb": "https://pbs.twimg.com/media/HXKugzybMAAKs0C?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HXKugzybMAAKs0C?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2136059756100161750",
+   "thumb": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-27",
@@ -10124,9 +10125,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2135974031262437679",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/hymel_info/status/2136061643490820484",
+   "thumb": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2026-12-30",
@@ -10703,10 +10704,10 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2135959098600673686",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/idoll_omiya/status/2136059756100161750",
+   "thumb": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-24T18:00:37+09:00"
+ "updated": "2026-12-24T22:00:35+09:00"
 }
