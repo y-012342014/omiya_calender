@@ -10178,17 +10178,17 @@
    "venue": "YOKOHAMA COAST garage+",
    "open": "17:40",
    "start": "18:00",
-   "stage": null,
+   "stage": "18:50-19:10 / 01:10-01:30",
    "tickets": [
     "https://tiget.net/events/547301"
    ],
    "type": "live",
    "status": "scheduled",
-   "sale": null,
+   "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2133155179276959899",
-   "thumb": "https://pbs.twimg.com/media/HZgrsbBbAAApNdl?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZgrsbBbAAApNdl?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2136446877998670142",
+   "thumb": "https://pbs.twimg.com/media/HaX-c9PacAAhksb?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaX-c9PacAAhksb?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-31",
@@ -10202,19 +10202,19 @@
    "date": "2026-12-31",
    "title": "IDOL LIVE JAPAN 年越しSP",
    "venue": "YOKOHAMA COAST garage+",
-   "open": "17:40",
-   "start": "18:00",
-   "stage": null,
+   "open": "18:00",
+   "start": "18:20",
+   "stage": "21:05-21:25",
    "tickets": [
     "https://tiget.net/events/547301"
    ],
    "type": "live",
    "status": "scheduled",
-   "sale": null,
+   "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133155179809685887",
-   "thumb": "https://pbs.twimg.com/media/HZgse7Ia0AAO1-W?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZgse7Ia0AAO1-W?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2136446882742411630",
+   "thumb": "https://pbs.twimg.com/media/HaYAwpPaoAAQyRd?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaYAwpPaoAAQyRd?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-31",
@@ -10730,5 +10730,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-25T22:00:17+09:00"
+ "updated": "2026-12-26T08:00:27+09:00"
 }
