@@ -10135,9 +10135,9 @@
    "date": "2026-12-30",
    "title": "FUTURE: SUPER LIVE",
    "venue": "大塚FUTURE",
-   "open": "12:30",
-   "start": "13:00",
-   "stage": null,
+   "open": "13:00",
+   "start": "13:25",
+   "stage": "15:30-15:50",
    "tickets": [
     "https://tiget.net/events/549301"
    ],
@@ -10145,9 +10145,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2135722104192676201",
-   "thumb": "https://pbs.twimg.com/media/HaNw43QaUAEqwFs?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaNw43QaUAEqwFs?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2136324853510844785",
+   "thumb": "https://pbs.twimg.com/media/HaWz3YnbkAAszAx?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaWz3YnbkAAszAx?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-31",
@@ -10709,5 +10709,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-25T12:00:29+09:00"
+ "updated": "2026-12-25T18:00:28+09:00"
 }
