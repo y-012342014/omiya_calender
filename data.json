@@ -10125,9 +10125,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136061643490820484",
-   "thumb": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2136295878680023082",
+   "thumb": null,
+   "image": null
   },
   {
    "key": "hymel_info|2026-12-30",
@@ -10709,5 +10709,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-24T22:00:35+09:00"
+ "updated": "2026-12-25T12:00:29+09:00"
 }
