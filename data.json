@@ -10133,6 +10133,58 @@
    "key": "idoll_omiya|2026-12-29",
    "account": "idoll_omiya",
    "date": "2026-12-29",
+   "title": "IDOL CONTENT EXPO~年末大感謝!秋葉原サーキット夢千祭SP!!!~",
+   "venue": "秋葉原サーキットイベント",
+   "open": "09:45",
+   "start": "10:10",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/550262"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2136703556334018839",
+   "thumb": "https://pbs.twimg.com/media/HacQ4BJasAAE9fM?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HacQ4BJasAAE9fM?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "hymel_info|2026-12-29",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "hymel_info|2026-12-29",
+   "account": "hymel_info",
+   "date": "2026-12-29",
+   "title": "IDOL CONTENT EXPO~年末大感謝!秋葉原サーキット夢千祭SP!!!~",
+   "venue": "秋葉原サーキットイベント",
+   "open": "09:45",
+   "start": "10:10",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/550262"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2136703950569304520",
+   "thumb": "https://pbs.twimg.com/media/HacX0aCbQAA73PS?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HacX0aCbQAA73PS?format=jpg&name=medium",
+   "also": [
+    {
+     "key": "idoll_omiya|2026-12-29",
+     "how": "same"
+    }
+   ]
+  },
+  {
+   "key": "idoll_omiya|2026-12-29|2",
+   "account": "idoll_omiya",
+   "date": "2026-12-29",
    "title": "しごおさFes",
    "venue": "浅草花劇場",
    "open": "10:50",
@@ -10144,11 +10196,11 @@
    ],
    "type": "live",
    "status": "scheduled",
-   "sale": null,
+   "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2136431773709992398",
-   "thumb": "https://pbs.twimg.com/media/HaX2FZdaEAAIRMi?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaX2FZdaEAAIRMi?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2136706690313785514",
+   "thumb": "https://pbs.twimg.com/media/HacbDWPboAAqrXr?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HacbDWPboAAqrXr?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2026-12-30",
@@ -10730,5 +10782,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-26T12:00:15+09:00"
+ "updated": "2026-12-26T18:00:24+09:00"
 }
