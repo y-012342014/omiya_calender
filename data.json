@@ -10030,9 +10030,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136061643490820484",
-   "thumb": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaTP0UGaEAAOn5v?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2136612961439588768",
+   "thumb": "https://pbs.twimg.com/media/HaNw-FqbEAAknBB?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaNw-FqbEAAknBB?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-27",
@@ -10125,7 +10125,7 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136295878680023082",
+   "post": "https://x.com/hymel_info/status/2136643167659426284",
    "thumb": null,
    "image": null
   },
@@ -10730,5 +10730,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-26T08:00:27+09:00"
+ "updated": "2026-12-26T12:00:15+09:00"
 }
