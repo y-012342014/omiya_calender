@@ -10038,7 +10038,7 @@
    "key": "idoll_omiya|2026-12-27",
    "account": "idoll_omiya",
    "date": "2026-12-27",
-   "title": "冠Fes-カンフェス-年末SP-",
+   "title": "冠Fes-カンフェス-年末SP",
    "venue": "Zirco Tokyo",
    "open": "08:45",
    "start": "08:55",
@@ -10051,9 +10051,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2136059756100161750",
-   "thumb": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2137020662757663170",
+   "thumb": "https://pbs.twimg.com/media/HZ-g8wzbsAAzrLw?format=png&name=small",
+   "image": "https://pbs.twimg.com/media/HZ-g8wzbsAAzrLw?format=png&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-27",
@@ -10112,7 +10112,7 @@
    "key": "hymel_info|2026-12-28",
    "account": "hymel_info",
    "date": "2026-12-28",
-   "title": "1周年記念ライブ #パチパチパーティー",
+   "title": "冠Fes-カンフェス-年末SP",
    "venue": "代々木ミューズホール",
    "open": "19:00",
    "start": "19:20",
@@ -10126,9 +10126,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136794153791234441",
-   "thumb": "https://pbs.twimg.com/media/Hadq0mzaMAAHd1P?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/Hadq0mzaMAAHd1P?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2137063192581001414",
+   "thumb": null,
+   "image": null
   },
   {
    "key": "idoll_omiya|2026-12-29",
@@ -10783,5 +10783,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-27T12:00:19+09:00"
+ "updated": "2026-12-27T18:00:15+09:00"
 }
