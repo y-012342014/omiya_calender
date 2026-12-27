@@ -10065,7 +10065,7 @@
    "key": "hymel_info|2026-12-27",
    "account": "hymel_info",
    "date": "2026-12-27",
-   "title": "冠Fes-カンフェス-年末SP-",
+   "title": "冠Fes-カンフェス-年末SP",
    "venue": "Zirco Tokyo",
    "open": "08:45",
    "start": "08:55",
@@ -10078,9 +10078,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136794153791234441",
-   "thumb": "https://pbs.twimg.com/media/Hadq0mzaMAAHd1P?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/Hadq0mzaMAAHd1P?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2136975354229346729",
+   "thumb": "https://pbs.twimg.com/media/HZA8NmBaUAArLT2?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HZA8NmBaUAArLT2?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-27",
@@ -10609,9 +10609,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129931438078275854",
-   "thumb": "https://pbs.twimg.com/media/HYv4UjIbIAAoJD2?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYv4UjIbIAAoJD2?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2136990457146331543",
+   "thumb": "https://pbs.twimg.com/media/HYv4qaBbUAAq0-K?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYv4qaBbUAAq0-K?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2027-01-17",
@@ -10624,7 +10624,7 @@
    "account": "hymel_info",
    "date": "2027-01-17",
    "title": "朝陽奈みみ生誕祭",
-   "venue": "代々木ミューズホールにて開催予定の『朝陽奈みみ生誕祭』には出演予定です。",
+   "venue": "代々木ミューズホール",
    "open": "11:00",
    "start": "11:30",
    "stage": null,
@@ -10635,9 +10635,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2135729638592983466",
-   "thumb": "https://pbs.twimg.com/media/HYnZVNUboAAXheC?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYnZVNUboAAXheC?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2136990460711178344",
+   "thumb": "https://pbs.twimg.com/media/HYnZ11FbQAAi8_p?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HYnZ11FbQAAi8_p?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-17",
@@ -10783,5 +10783,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-26T22:00:19+09:00"
+ "updated": "2026-12-27T12:00:19+09:00"
 }
