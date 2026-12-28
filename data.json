@@ -10676,6 +10676,26 @@
    ]
   },
   {
+   "key": "idoll_omiya|2027-01-23",
+   "account": "idoll_omiya",
+   "date": "2027-01-23",
+   "title": "BeeHappy ~推しに恋する♡ハニータイムSP!!!~",
+   "venue": "WITH HARAJUKU HALL",
+   "open": "09:40",
+   "start": "10:00",
+   "stage": "11:25-11:40",
+   "tickets": [
+    "https://tiget.net/events/550056"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/idoll_omiya/status/2137534045735080114",
+   "thumb": "https://pbs.twimg.com/media/HajHduUacAATFfy?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HajHduUacAATFfy?format=jpg&name=medium"
+  },
+  {
    "key": "hymel_info|2027-01-23",
    "account": "hymel_info",
    "date": "2027-01-23",
@@ -10781,7 +10801,25 @@
    "post": "https://x.com/idoll_omiya/status/2136059756100161750",
    "thumb": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=small",
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
+  },
+  {
+   "key": "hymel_info|2027-09-12",
+   "account": "hymel_info",
+   "date": "2027-09-12",
+   "title": "2nd ONE MAN LIVE",
+   "venue": "赤羽ReNY alpha",
+   "open": null,
+   "start": null,
+   "stage": null,
+   "tickets": [],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2137527174546771984",
+   "thumb": null,
+   "image": null
   }
  ],
- "updated": "2026-12-28T18:00:34+09:00"
+ "updated": "2026-12-28T22:00:37+09:00"
 }
