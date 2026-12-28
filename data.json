@@ -10126,9 +10126,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2137337735375376397",
-   "thumb": "https://pbs.twimg.com/media/HajTeESaEAAegky?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HajTeESaEAAegky?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2137482359570301096",
+   "thumb": null,
+   "image": null
   },
   {
    "key": "idoll_omiya|2026-12-29",
@@ -10821,5 +10821,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-28T22:00:37+09:00"
+ "updated": "2026-12-28T22:38:17+09:00"
 }
