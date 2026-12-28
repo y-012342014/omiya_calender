@@ -10161,10 +10161,10 @@
    "account": "hymel_info",
    "date": "2026-12-29",
    "title": "IDOL CONTENT EXPO",
-   "venue": "秋葉原サーキットイベント",
+   "venue": "TwinBoxAKIHABARA",
    "open": "09:45",
    "start": "10:10",
-   "stage": null,
+   "stage": "10:40-11:10",
    "tickets": [
     "https://tiget.net/events/550262"
    ],
@@ -10172,9 +10172,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136779054959178236",
-   "thumb": "https://pbs.twimg.com/media/HacZQRlbwAAaD07?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HacZQRlbwAAaD07?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2137387091801801139",
+   "thumb": "https://pbs.twimg.com/media/HamGNQlawAAsRkT?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HamGNQlawAAsRkT?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-29",
@@ -10783,5 +10783,5 @@
    "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
   }
  ],
- "updated": "2026-12-28T12:00:49+09:00"
+ "updated": "2026-12-28T18:00:34+09:00"
 }
