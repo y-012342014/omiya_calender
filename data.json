@@ -10465,7 +10465,7 @@
    "venue": null,
    "open": "12:00",
    "start": "13:00",
-   "stage": null,
+   "stage": "15:20-15:40",
    "tickets": [
     "https://livepocket.jp/e/newyear2027"
    ],
@@ -10473,9 +10473,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133547764705566886",
-   "thumb": "https://pbs.twimg.com/media/HZs7mDJaUAA24Om?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZs7mDJaUAA24Om?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2137911539466195064",
+   "thumb": "https://pbs.twimg.com/media/HativuLbgAA73m2?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HativuLbgAA73m2?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-05",
@@ -10679,7 +10679,7 @@
    "key": "idoll_omiya|2027-01-23",
    "account": "idoll_omiya",
    "date": "2027-01-23",
-   "title": "BeeHappy ~推しに恋する♡ハニータイムSP!!!~",
+   "title": "BeeHappy",
    "venue": "WITH HARAJUKU HALL",
    "open": "09:40",
    "start": "10:00",
@@ -10691,9 +10691,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2137534045735080114",
-   "thumb": "https://pbs.twimg.com/media/HajHduUacAATFfy?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HajHduUacAATFfy?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2137896420535422988",
+   "thumb": "https://pbs.twimg.com/media/HajHnVSa4AEBkWU?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HajHnVSa4AEBkWU?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2027-01-23",
@@ -10821,5 +10821,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-29T12:00:19+09:00"
+ "updated": "2026-12-30T08:00:18+09:00"
 }
