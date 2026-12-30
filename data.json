@@ -10219,9 +10219,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136324853510844785",
-   "thumb": "https://pbs.twimg.com/media/HaWz3YnbkAAszAx?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaWz3YnbkAAszAx?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2138107825255764067",
+   "thumb": "https://pbs.twimg.com/media/HaXPjIebsAA89g6?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaXPjIebsAA89g6?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2026-12-31",
@@ -10502,6 +10502,26 @@
      "how": "same"
     }
    ]
+  },
+  {
+   "key": "hymel_info|2027-01-07",
+   "account": "hymel_info",
+   "date": "2027-01-07",
+   "title": "NIPPORI SUPER LIVE 七福にゃんこ☆新春宝船編",
+   "venue": "日暮里ネコシアター",
+   "open": "14:30",
+   "start": "15:00",
+   "stage": null,
+   "tickets": [
+    "https://tiget.net/events/551036"
+   ],
+   "type": "live",
+   "status": "scheduled",
+   "sale": null,
+   "sale_start": null,
+   "post": "https://x.com/hymel_info/status/2138198433236238412",
+   "thumb": "https://pbs.twimg.com/media/HaxgvBOagAAgVjK?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaxgvBOagAAgVjK?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-01-08",
@@ -10841,5 +10861,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-30T12:00:16+09:00"
+ "updated": "2026-12-30T18:00:29+09:00"
 }
