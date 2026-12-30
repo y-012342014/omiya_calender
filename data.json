@@ -10227,10 +10227,10 @@
    "key": "idoll_omiya|2026-12-31",
    "account": "idoll_omiya",
    "date": "2026-12-31",
-   "title": "IDOL LIVE JAPAN 年越しSP",
+   "title": "23:55~00:25",
    "venue": "YOKOHAMA COAST garage+",
-   "open": "17:40",
-   "start": "18:00",
+   "open": "18:00",
+   "start": "18:20",
    "stage": "18:50-19:10 / 01:10-01:30",
    "tickets": [
     "https://tiget.net/events/547301"
@@ -10239,9 +10239,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2136446877998670142",
-   "thumb": "https://pbs.twimg.com/media/HaX-c9PacAAhksb?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaX-c9PacAAhksb?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2138260138133684583",
+   "thumb": "https://pbs.twimg.com/media/HaygQlqbgAAyK2m?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaygQlqbgAAyK2m?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2026-12-31",
@@ -10253,7 +10253,7 @@
    "key": "hymel_info|2026-12-31",
    "account": "hymel_info",
    "date": "2026-12-31",
-   "title": "IDOL LIVE JAPAN 年越しSP",
+   "title": "メインステージ",
    "venue": "YOKOHAMA COAST garage+",
    "open": "18:00",
    "start": "18:20",
@@ -10265,9 +10265,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136446882742411630",
-   "thumb": "https://pbs.twimg.com/media/HaYAwpPaoAAQyRd?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaYAwpPaoAAQyRd?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2138260665035084173",
+   "thumb": "https://pbs.twimg.com/media/HaygnSHbQAAYKeU?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaygnSHbQAAYKeU?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2026-12-31",
@@ -10507,10 +10507,10 @@
    "key": "hymel_info|2027-01-07",
    "account": "hymel_info",
    "date": "2027-01-07",
-   "title": "NIPPORI SUPER LIVE 七福にゃんこ☆新春宝船編",
+   "title": "NIPPORI SUPER LIVE",
    "venue": "日暮里ネコシアター",
-   "open": "14:30",
-   "start": "15:00",
+   "open": "14:45",
+   "start": "15:10",
    "stage": null,
    "tickets": [
     "https://tiget.net/events/551036"
@@ -10519,9 +10519,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2138198433236238412",
-   "thumb": "https://pbs.twimg.com/media/HaxgvBOagAAgVjK?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaxgvBOagAAgVjK?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2138267565705289941",
+   "thumb": "https://pbs.twimg.com/media/HaynAyUbgAAvWEH?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HaynAyUbgAAvWEH?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-01-08",
@@ -10665,7 +10665,7 @@
    "key": "hymel_info|2027-01-17",
    "account": "hymel_info",
    "date": "2027-01-17",
-   "title": "朝陽奈みみ生誕祭",
+   "title": "絵日記",
    "venue": "代々木ミューズホール",
    "open": "11:00",
    "start": "11:30",
@@ -10677,9 +10677,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2136990460711178344",
-   "thumb": "https://pbs.twimg.com/media/HYnZ11FbQAAi8_p?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYnZ11FbQAAi8_p?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2138289014100648088",
+   "thumb": "https://pbs.twimg.com/media/HajPwZGagAA_9qC?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HajPwZGagAA_9qC?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-17",
@@ -10863,5 +10863,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-30T22:00:31+09:00"
+ "updated": "2026-12-31T08:00:24+09:00"
 }
