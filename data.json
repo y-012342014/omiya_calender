@@ -10335,7 +10335,7 @@
    "venue": "S.U.B TOKYO",
    "open": "16:10",
    "start": "16:30",
-   "stage": null,
+   "stage": "17:30-18:00",
    "tickets": [
     "https://ticketdive.com/event/kaizokufes2027"
    ],
@@ -10343,9 +10343,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2134967124644749478",
-   "thumb": "https://pbs.twimg.com/media/HZ_NWMEbQAELQJY?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZ_NWMEbQAELQJY?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2138232922452939076",
+   "thumb": "https://pbs.twimg.com/media/HayHefmasAErjDy?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HayHefmasAErjDy?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-01|2",
@@ -10361,7 +10361,7 @@
    "venue": "S.U.B TOKYO",
    "open": "16:10",
    "start": "16:30",
-   "stage": null,
+   "stage": "18:30-19:00",
    "tickets": [
     "https://ticketdive.com/event/kaizokufes2027"
    ],
@@ -10369,9 +10369,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2134967113206862089",
-   "thumb": "https://pbs.twimg.com/media/HZ-iCToaYAESyrg?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZ-iCToaYAESyrg?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2138228615133155695",
+   "thumb": "https://pbs.twimg.com/media/Haw5P_jbMAAuOTY?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/Haw5P_jbMAAuOTY?format=jpg&name=medium",
    "also": [
     {
      "key": "hymel_info|2027-01-01|2",
@@ -10387,7 +10387,7 @@
    "venue": "渋谷ストリームホール",
    "open": "13:00",
    "start": "13:15",
-   "stage": null,
+   "stage": "15:00-15:20",
    "tickets": [
     "https://tiget.net/events/550327"
    ],
@@ -10395,9 +10395,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2138047421150290314",
-   "thumb": "https://pbs.twimg.com/media/HauIs4SbcAUW9Mn?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HauIs4SbcAUW9Mn?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2138223281631359095",
+   "thumb": "https://pbs.twimg.com/media/Hax-XLCbIAA8pJN?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/Hax-XLCbIAA8pJN?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-01-03",
@@ -10603,15 +10603,17 @@
    "venue": "白金高輪SELENE b2",
    "open": "11:00",
    "start": "11:15",
-   "stage": null,
-   "tickets": [],
+   "stage": "18:50-19:10",
+   "tickets": [
+    "https://standup.zaiko.io/item/386996"
+   ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2130271188257550643",
-   "thumb": "https://pbs.twimg.com/media/HY6q86Wb0AAoXwR?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HY6q86Wb0AAoXwR?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2138228624985911769",
+   "thumb": "https://pbs.twimg.com/media/HayCr25bgAA4PWX?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/HayCr25bgAA4PWX?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-01-11|2",
@@ -10861,5 +10863,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-30T18:00:29+09:00"
+ "updated": "2026-12-30T22:00:31+09:00"
 }
