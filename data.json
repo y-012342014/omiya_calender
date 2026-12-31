@@ -10279,7 +10279,7 @@
    "key": "idoll_omiya|2027-01-01",
    "account": "idoll_omiya",
    "date": "2027-01-01",
-   "title": "LEMONADE SODA Happy New Year",
+   "title": "IDOL LIVE JAPAN 年越しSP",
    "venue": "浅草花劇場",
    "open": "11:00",
    "start": "11:20",
@@ -10291,9 +10291,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/idoll_omiya/status/2129048114858520692",
-   "thumb": "https://pbs.twimg.com/media/HYnO_fOawAA-uek?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYnO_fOawAA-uek?format=jpg&name=medium",
+   "post": "https://x.com/idoll_omiya/status/2138686917898109184",
+   "thumb": null,
+   "image": null,
    "also": [
     {
      "key": "hymel_info|2027-01-01",
@@ -10305,7 +10305,7 @@
    "key": "hymel_info|2027-01-01",
    "account": "hymel_info",
    "date": "2027-01-01",
-   "title": "LEMONADE SODA Happy New Year",
+   "title": "IDOL LIVE JAPAN 年越しSP",
    "venue": "浅草花劇場",
    "open": "11:00",
    "start": "11:20",
@@ -10317,9 +10317,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2129048111465283866",
-   "thumb": "https://pbs.twimg.com/media/HYnlD7mbkAAqfWf?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HYnlD7mbkAAqfWf?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2138633870845349954",
+   "thumb": null,
+   "image": null,
    "also": [
     {
      "key": "idoll_omiya|2027-01-01",
@@ -10840,7 +10840,7 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2138586857458041067",
+   "post": "https://x.com/idoll_omiya/status/2138686917898109184",
    "thumb": null,
    "image": null
   },
@@ -10848,7 +10848,7 @@
    "key": "hymel_info|2027-09-12",
    "account": "hymel_info",
    "date": "2027-09-12",
-   "title": "2nd ONE MAN LIVE",
+   "title": "HyperMelty 2nd ワンマンライブ",
    "venue": "赤羽ReNY alpha",
    "open": null,
    "start": null,
@@ -10858,10 +10858,10 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2137527174546771984",
+   "post": "https://x.com/hymel_info/status/2138633870845349954",
    "thumb": null,
    "image": null
   }
  ],
- "updated": "2026-12-31T22:00:11+09:00"
+ "updated": "2027-01-01T08:00:37+09:00"
 }
