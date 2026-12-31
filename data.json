@@ -10840,9 +10840,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2136059756100161750",
-   "thumb": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaTOxXJbYAMMHPJ?format=jpg&name=medium"
+   "post": "https://x.com/idoll_omiya/status/2138586857458041067",
+   "thumb": null,
+   "image": null
   },
   {
    "key": "hymel_info|2027-09-12",
@@ -10863,5 +10863,5 @@
    "image": null
   }
  ],
- "updated": "2026-12-31T18:00:20+09:00"
+ "updated": "2026-12-31T22:00:11+09:00"
 }
