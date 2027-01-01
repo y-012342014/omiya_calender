@@ -10298,6 +10298,10 @@
     {
      "key": "hymel_info|2027-01-01",
      "how": "same"
+    },
+    {
+     "key": "hymel_info|2027-01-01|2",
+     "how": "same"
     }
    ]
   },
@@ -10331,7 +10335,7 @@
    "key": "hymel_info|2027-01-01|2",
    "account": "hymel_info",
    "date": "2027-01-01",
-   "title": "KAIZOKU FES 新春Special",
+   "title": "LEMONADE SODA Happy New Year",
    "venue": "S.U.B TOKYO",
    "open": "16:10",
    "start": "16:30",
@@ -10344,10 +10348,14 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2138787313681387738",
-   "thumb": "https://pbs.twimg.com/media/HazPZtOaIAMLPix?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HazPZtOaIAMLPix?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2138883006509253058",
+   "thumb": null,
+   "image": null,
    "also": [
+    {
+     "key": "idoll_omiya|2027-01-01",
+     "how": "same"
+    },
     {
      "key": "idoll_omiya|2027-01-01|2",
      "how": "same"
@@ -10435,17 +10443,18 @@
    "venue": "下北沢シャングリラ/MOSAiC/ERA/WAVER",
    "open": "11:00",
    "start": "11:30",
-   "stage": null,
+   "stage": "12:20-12:45",
    "tickets": [
-    "https://t-dv.com/idolnewyearfeverever"
+    "https://t-dv.com/idolnewyearfeverever",
+    "https://ticketdive.com/event/idolnewyearfeverever?td_inapp_from=x.1798777755"
    ],
    "type": "live",
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2133895052443136116",
-   "thumb": "https://pbs.twimg.com/media/HZusKdFbkAEFcGJ?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HZusKdFbkAEFcGJ?format=jpg&name=medium",
+   "post": "https://x.com/hymel_info/status/2138855375420191091",
+   "thumb": "https://pbs.twimg.com/media/Ha69mV3bQAAuf4k?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/Ha69mV3bQAAuf4k?format=jpg&name=medium",
    "also": [
     {
      "key": "idoll_omiya|2027-01-03",
@@ -10513,7 +10522,7 @@
    "venue": "日暮里ネコシアター",
    "open": "14:45",
    "start": "15:10",
-   "stage": null,
+   "stage": "19:00-19:20",
    "tickets": [
     "https://tiget.net/events/551036"
    ],
@@ -10521,9 +10530,9 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2138267565705289941",
-   "thumb": "https://pbs.twimg.com/media/HaynAyUbgAAvWEH?format=jpg&name=small",
-   "image": "https://pbs.twimg.com/media/HaynAyUbgAAvWEH?format=jpg&name=medium"
+   "post": "https://x.com/hymel_info/status/2138858755152547857",
+   "thumb": "https://pbs.twimg.com/media/Ha7AoJ3aMAAI4DU?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/Ha7AoJ3aMAAI4DU?format=jpg&name=medium"
   },
   {
    "key": "idoll_omiya|2027-01-08",
@@ -10842,9 +10851,9 @@
    "status": "scheduled",
    "sale": "on",
    "sale_start": "2026-11-09",
-   "post": "https://x.com/idoll_omiya/status/2138686917898109184",
-   "thumb": null,
-   "image": null
+   "post": "https://x.com/idoll_omiya/status/2138841179693408412",
+   "thumb": "https://pbs.twimg.com/media/Ha6uzkTaMAEkEq6?format=jpg&name=small",
+   "image": "https://pbs.twimg.com/media/Ha6uzkTaMAEkEq6?format=jpg&name=medium"
   },
   {
    "key": "hymel_info|2027-09-12",
@@ -10860,10 +10869,10 @@
    "status": "scheduled",
    "sale": null,
    "sale_start": null,
-   "post": "https://x.com/hymel_info/status/2138633870845349954",
+   "post": "https://x.com/hymel_info/status/2138883006509253058",
    "thumb": null,
    "image": null
   }
  ],
- "updated": "2027-01-01T12:00:35+09:00"
+ "updated": "2027-01-01T18:00:12+09:00"
 }
